@@ -34,7 +34,7 @@ INF = 1 << 62
 
 # A source is searched bidirectionally per pair only when it has at most
 # this many distinct targets and the graph has at least MIN_BIDIR_N nodes.
-MAX_BIDIR_TARGETS = 64
+MAX_BIDIR_TARGETS = 32
 MIN_BIDIR_N = 2000
 # Bidirectional work budget per source (heap pops plus edge relaxations);
 # a source that exceeds it finishes with one plain Dijkstra instead.
